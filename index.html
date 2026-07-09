@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffeaf5" />
+  <title>AnimeWorld — Garry's Mod Loading Screen</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <main class="loading-screen">
+    <div class="background-slides" id="backgroundSlides" aria-hidden="true"></div>
+    <div class="aurora-layer" aria-hidden="true"></div>
+    <div class="pattern-layer" aria-hidden="true"></div>
+    <div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+    <section class="hero-card" aria-label="Загрузка сервера AnimeWorld">
+      <div class="kicker">GMOD SERVER // KAWAII JAPAN // ROLEPLAY</div>
+
+      <div class="brand-copy">
+        <div class="eyebrow">Добро пожаловать на сервер</div>
+        <h1>AnimeWorld</h1>
+        <p>Кавайная Япония, ночная сакура, мягкий неон и спокойная ролевая атмосфера в Garry's Mod.</p>
+      </div>
+
+      <div class="tip-panel">
+        <div class="tip-meta">
+          <span>Совет</span>
+          <span id="tipNumber">01</span>
+        </div>
+        <p id="tipText">Соблюдай атмосферу сервера: уважай игроков, поддерживай роль и не ломай сцену без причины.</p>
+      </div>
+
+      <div class="server-grid">
+        <div>
+          <span>Сервер</span>
+          <strong id="serverName">AnimeWorld</strong>
+        </div>
+        <div>
+          <span>Карта</span>
+          <strong id="mapName">gm_animeworld</strong>
+        </div>
+        <div>
+          <span>Режим</span>
+          <strong id="gameMode">Garry's Mod</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="loading-footer" aria-label="Прогресс загрузки">
+      <div class="status-row">
+        <span id="footerStatus">Подключение к AnimeWorld...</span>
+        <strong id="progressValue">0%</strong>
+      </div>
+
+      <div class="progress-shell">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+          <div class="progress-gloss"></div>
+        </div>
+      </div>
+
+      <div class="download-row">
+        <span id="fileStatus">Ожидание списка файлов</span>
+        <span id="fileCounter">0 / 0</span>
+      </div>
+
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
